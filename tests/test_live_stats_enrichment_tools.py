@@ -8,12 +8,11 @@ from __future__ import annotations
 
 import httpx
 import pytest
+from fixtures_live import LIVE_DOI, LIVE_ITEM_ID, assert_feed, identifier_query
 
 from pure_mpg_mcp import server
 from pure_mpg_mcp.client import PureClient
 from pure_mpg_mcp.enrichment import unavailable_sources
-
-from fixtures_live import LIVE_DOI, LIVE_ITEM_ID, assert_feed, identifier_query
 
 pytestmark = [pytest.mark.network, pytest.mark.asyncio(loop_scope="session")]
 

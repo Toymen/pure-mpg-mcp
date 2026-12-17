@@ -56,6 +56,6 @@ async def _language_codes() -> list[str]:
         codes = sorted({e["id"] for e in entries if e.get("id")})
         if codes:
             return codes
-    except Exception:  # noqa: BLE001 — CONE is best-effort here; the static list is the fallback
+    except Exception:  # noqa: BLE001, S110 — CONE is best-effort here; the static list is the fallback
         pass
     return _LANGUAGES

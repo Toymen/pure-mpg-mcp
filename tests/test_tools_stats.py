@@ -4,9 +4,9 @@ from __future__ import annotations
 
 from unittest.mock import AsyncMock, patch
 
-from pure_mpg_mcp import server
-
 from helpers import _dated_record, _record_with_creators, _year_of_filter
+
+from pure_mpg_mcp import server
 
 
 async def test_publication_statistics_year_counts_each_year():

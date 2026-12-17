@@ -1,7 +1,6 @@
-import json
 import importlib.util
+import json
 from pathlib import Path
-
 
 PUBLIC_OPENAPI = Path("openapi/pure-public.openapi.json")
 GENERATOR = Path("scripts/generate_public_openapi.py")

@@ -7,10 +7,9 @@ Run with:
 from __future__ import annotations
 
 import pytest
+from fixtures_live import LIVE_CONTEXT_ID, LIVE_OU_ID, assert_feed
 
 from pure_mpg_mcp import server
-
-from fixtures_live import LIVE_CONTEXT_ID, LIVE_OU_ID, assert_feed
 
 pytestmark = [pytest.mark.network, pytest.mark.asyncio(loop_scope="session")]
 

@@ -14,7 +14,6 @@ from collections import Counter
 
 import httpx
 
-
 BASE_URL = "https://pure.mpg.de/rest"
 BODY = {"query": {"match_all": {}}, "size": 0, "from": 0}
 

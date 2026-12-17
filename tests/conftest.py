@@ -2,11 +2,11 @@ import os
 
 import httpx
 import pytest
-
 from fixtures_cone import cone_handler
 from fixtures_datasets import datasets_handler
 from fixtures_enrich import enrich_handler
 from fixtures_pure import mock_transport, pure_handler
+
 from pure_mpg_mcp.client import PureClient
 from pure_mpg_mcp.cone import ConeClient
 from pure_mpg_mcp.datasets import Datasets

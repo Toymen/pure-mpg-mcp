@@ -5,7 +5,6 @@ from pathlib import Path
 
 import pytest
 
-
 _PROBE_PATH = Path(__file__).parents[1] / "scripts" / "probe_public_limits.py"
 _SPEC = importlib.util.spec_from_file_location("probe_public_limits", _PROBE_PATH)
 assert _SPEC and _SPEC.loader

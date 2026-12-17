@@ -5,10 +5,9 @@ from __future__ import annotations
 from unittest.mock import AsyncMock, patch
 
 import pytest
+from helpers import _search_payload
 
 from pure_mpg_mcp import server
-
-from helpers import _search_payload
 
 
 async def test_search_publications_builds_filtered_query():

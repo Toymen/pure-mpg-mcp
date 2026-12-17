@@ -4,10 +4,9 @@ from __future__ import annotations
 
 import httpx
 import pytest
+from fixtures_enrich import enrich_handler
 
 from pure_mpg_mcp.enrichment import Enrichment
-
-from fixtures_enrich import enrich_handler
 
 
 async def test_fetch_combines_all_sources(enrich):
