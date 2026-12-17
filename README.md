@@ -8,7 +8,7 @@
 
 An [MCP](https://modelcontextprotocol.io) server for the **PuRe (PubMan) REST API** — the Max Planck Society's publication repository at [pure.mpg.de](https://pure.mpg.de).
 
-It lets any MCP client (Claude Desktop, Claude Code, etc.) search and retrieve Max Planck publications, organizational units, collections, and feeds.
+It lets any MCP client (Claude Desktop, Claude Code, etc.) search, export, and analyze Max Planck publications, organizational units, collections, and feeds — and enrich them with citations, open-access full text, and linked research data.
 
 > **Public & read-only.** This server is anonymous: it only reaches `RELEASED`, publicly visible records. It does **not** log in, write, or access embargoed/private content. The PuRe write/curation/admin endpoints require authorization and are intentionally not exposed.
 
