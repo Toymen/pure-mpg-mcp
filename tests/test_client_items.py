@@ -3,10 +3,9 @@
 from __future__ import annotations
 
 import httpx
+from fixtures_pure import mock_transport
 
 from pure_mpg_mcp.client import PureClient
-
-from fixtures_pure import mock_transport
 
 
 async def test_search_items_posts_query_with_sort_and_search_after(pure):

@@ -11,10 +11,9 @@ outages should not block the normal offline suite.
 from __future__ import annotations
 
 import pytest
+from fixtures_live import LIVE_DOI, LIVE_FILE_ID, LIVE_FILE_ITEM_ID, LIVE_ITEM_ID, identifier_query
 
 from pure_mpg_mcp import server
-
-from fixtures_live import LIVE_DOI, LIVE_FILE_ID, LIVE_FILE_ITEM_ID, LIVE_ITEM_ID, identifier_query
 
 pytestmark = [pytest.mark.network, pytest.mark.asyncio(loop_scope="session")]
 

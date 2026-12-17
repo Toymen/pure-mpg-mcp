@@ -4,10 +4,9 @@ from __future__ import annotations
 
 import httpx
 import pytest
+from fixtures_datasets import ARTICLE_DOI
 
 from pure_mpg_mcp.datasets import DOI_SOURCES, ORCID_SOURCES, Datasets, normalize_orcid
-
-from fixtures_datasets import ARTICLE_DOI
 
 
 def test_normalize_orcid():

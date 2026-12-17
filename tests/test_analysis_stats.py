@@ -2,9 +2,9 @@
 
 from __future__ import annotations
 
-from pure_mpg_mcp import analysis
-
 from helpers import ANALYSIS_RECORD as REC
+
+from pure_mpg_mcp import analysis
 
 
 def test_coauthorship_excludes_organization_creators_from_top_authors():

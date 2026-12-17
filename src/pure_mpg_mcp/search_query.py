@@ -28,7 +28,7 @@ def _date_clause(fields: list[str], gte: str | None, lte: str | None) -> dict[st
     return {"bool": {"should": range_clauses, "minimum_should_match": 1}}
 
 
-def _build_search_query(  # noqa: C901 — one clause per search criterion
+def _build_search_query(  # one clause per search criterion
     text: str | None = None,
     title: str | None = None,
     keyword: str | None = None,

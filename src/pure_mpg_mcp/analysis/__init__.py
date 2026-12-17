@@ -11,12 +11,12 @@ from .records import _data, _md, _year, clean_given_name, creators, is_open_acce
 from .stats import coauthorship, distribution
 
 __all__ = [
-    "clean_given_name",
-    "creators",
-    "is_open_access",
-    "distribution",
-    "coauthorship",
     "_data",
     "_md",
     "_year",
+    "clean_given_name",
+    "coauthorship",
+    "creators",
+    "distribution",
+    "is_open_access",
 ]

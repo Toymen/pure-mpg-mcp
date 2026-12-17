@@ -4,9 +4,9 @@ from __future__ import annotations
 
 from unittest.mock import AsyncMock, patch
 
-from pure_mpg_mcp import server
-
 from helpers import _authored_record, _record_with_creators
+
+from pure_mpg_mcp import server
 
 
 async def test_coauthorship_analysis():

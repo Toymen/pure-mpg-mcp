@@ -18,7 +18,7 @@ from typing import TYPE_CHECKING
 
 from .context import _client, _cone, _datasets, _enrich, mcp  # noqa: F401 — re-exported for tests
 from .stats_helpers import _language_codes  # noqa: F401 — re-exported for tests
-from .tools import *  # noqa: F401,F403 — registers every @mcp.tool() and re-exports it
+from .tools import *  # registers every @mcp.tool() and re-exports it
 from .vocab import _GENRES, _LANGUAGES  # noqa: F401 — re-exported for tests
 
 if TYPE_CHECKING:
@@ -43,7 +43,7 @@ def main() -> None:
         mcp.run()
 
 
-def _transport_security() -> "TransportSecuritySettings":
+def _transport_security() -> TransportSecuritySettings:
     """Configure the Host/Origin allow-list for HTTP transport.
 
     The MCP SDK enables DNS-rebinding protection by default, trusting only

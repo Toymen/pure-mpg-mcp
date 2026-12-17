@@ -8,7 +8,7 @@ import httpx
 
 from ..enrichment.sources import get_json
 
-__all__ = ["get_json", "post_json", "hit", "year_of", "strip_doi_url"]
+__all__ = ["get_json", "hit", "post_json", "strip_doi_url", "year_of"]
 
 
 async def post_json(client: httpx.AsyncClient, url: str, body: Any) -> Any | None:
