@@ -6,9 +6,12 @@ import asyncio
 import os
 import random
 from collections.abc import Awaitable, Callable
-from typing import Any
+from typing import TYPE_CHECKING, Any
 
 import httpx
+
+if TYPE_CHECKING:
+    from typing_extensions import Self
 
 DEFAULT_BASE_URL = "https://pure.mpg.de/rest"
 USER_AGENT = "pure-mpg-mcp/0.1 (+https://github.com/)"
@@ -35,7 +38,7 @@ class BaseClient:
     async def aclose(self) -> None:
         await self._client.aclose()
 
-    async def __aenter__(self) -> "BaseClient":
+    async def __aenter__(self) -> Self:
         return self
 
     async def __aexit__(self, *exc: object) -> None:

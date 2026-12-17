@@ -6,7 +6,6 @@ from pathlib import Path
 
 import pytest
 
-
 _PROBE_PATH = Path(__file__).parents[1] / "scripts" / "probe_large_result_window.py"
 _SPEC = importlib.util.spec_from_file_location("probe_large_result_window", _PROBE_PATH)
 assert _SPEC and _SPEC.loader

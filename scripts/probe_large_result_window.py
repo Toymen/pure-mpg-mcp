@@ -18,7 +18,6 @@ from dataclasses import dataclass
 
 import httpx
 
-
 BASE_URL = "https://pure.mpg.de/rest"
 SAFE_PAGE_SIZE = 20_000
 KNOWN_FAILING_PAGE_SIZE = 26_000

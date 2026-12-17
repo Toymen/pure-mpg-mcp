@@ -3,10 +3,9 @@
 from __future__ import annotations
 
 import httpx
+from fixtures_pure import mock_transport
 
 from pure_mpg_mcp.client import PureClient
-
-from fixtures_pure import mock_transport
 
 
 async def test_ous_search_get_and_toplevel(pure):

@@ -4,9 +4,9 @@ from __future__ import annotations
 
 from unittest.mock import AsyncMock, patch
 
-from pure_mpg_mcp import server
-
 from helpers import _item_with_doi
+
+from pure_mpg_mcp import server
 
 
 async def test_find_full_text_prefers_pure_files_then_unpaywall():

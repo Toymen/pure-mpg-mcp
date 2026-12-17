@@ -2,10 +2,10 @@
 
 from __future__ import annotations
 
+from helpers import ANALYSIS_RECORD as REC
+
 from pure_mpg_mcp import analysis
 from pure_mpg_mcp.analysis import clean_given_name
-
-from helpers import ANALYSIS_RECORD as REC
 
 
 def test_year_and_open_access():

@@ -86,7 +86,7 @@ async def analyze_authors(
                     entry["firstName"] = analysis.clean_given_name(resolved.get("givenName"))
                     entry["orcid"] = entry["orcid"] or resolved.get("orcid")
                     entry["affiliation"] = entry["affiliation"] or resolved.get("affiliation")
-                except Exception:  # noqa: BLE001 — authority lookups are best-effort
+                except Exception:  # noqa: BLE001, S110 — authority lookups are best-effort
                     pass
             per_author.append(entry)
 
