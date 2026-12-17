@@ -1,7 +1,7 @@
 [project]
 name = "pure-mpg-mcp"
 version = "0.1.5"
-description = "MCP server for the public PuRe (PubMan) REST API — search and retrieve Max Planck Society publications."
+description = "MCP server for MPG.PuRe, the Max Planck Society's publication repository: search, export and analyze publications and enrich them with citations, open-access full text and linked research data."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
