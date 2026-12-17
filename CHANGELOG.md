@@ -13,6 +13,20 @@ from [Conventional Commits](https://www.conventionalcommits.org/); see
   ScholeXplorer, DataCite, OpenAIRE, B2FIND, Crossref, Zenodo, Figshare,
   Dryad, and OpenAlex.
 
+## [0.1.6](https://github.com/Toymen/pure-mpg-mcp/compare/pure-mpg-mcp-v0.1.5...pure-mpg-mcp-v0.1.6) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** pin mcp below 2.0 so the server starts again ([3d64800](https://github.com/Toymen/pure-mpg-mcp/commit/3d64800bfc823ed9374ca0b85f7e48f83fa3e3cc))
+* pin mcp&lt;2 so the server starts, and fix ruff 0.17 lint errors ([9b9454c](https://github.com/Toymen/pure-mpg-mcp/commit/9b9454c17c9e455ff7507e74500f02bf4caedf60))
+
+
+### Documentation
+
+* describe enrichment and research-data tools in package summary ([1e8c745](https://github.com/Toymen/pure-mpg-mcp/commit/1e8c745a6e856dabe5ebf688c954109fa5ffde6b))
+* describe enrichment and research-data tools in package summary ([2057b21](https://github.com/Toymen/pure-mpg-mcp/commit/2057b21b5b95f068530b11c22e5125af449cc9c1))
+
 ## [0.1.5](https://github.com/Toymen/pure-mpg-mcp/compare/pure-mpg-mcp-v0.1.4...pure-mpg-mcp-v0.1.5) (2026-07-15)
 
 

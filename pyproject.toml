@@ -1,6 +1,6 @@
 [project]
 name = "pure-mpg-mcp"
-version = "0.1.5"
+version = "0.1.6"
 description = "MCP server for MPG.PuRe, the Max Planck Society's publication repository: search, export and analyze publications and enrich them with citations, open-access full text and linked research data."
 readme = "README.md"
 requires-python = ">=3.10"
